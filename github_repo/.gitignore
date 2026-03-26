@@ -1,0 +1,7 @@
+*.tsv
+*.fa
+*.fasta
+*.bam
+*.gtf
+*.log
+__pycache__/
